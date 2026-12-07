@@ -40,9 +40,3 @@
    * [Node.js](https://nodejs.org/) (Version 16 or higher recommended)
    * [Windows 10](https://www.microsoft.com/pt-br/software-download/windows10) (Version 20h2 or higher)
    
-   
-   ### Boot Protocol
-   1. Clone the repository:
-      ```bash
-      git clone https://github.com/LukzST/Pale-luna.git
-   
